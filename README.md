@@ -126,13 +126,6 @@ With the same 16 writes per interval, concentrated access touched 2 distinct pag
 
 Page 4 of 6 
 
-## Graph 
-
-
-
-<!-- Start of picture text -->
-Distinct pages accessed per interval (16-page region, 16 writes per interval)<br>16<br>14<br>12<br>10<br>Spread-out access (each of 16 pages once)<br>8 Concentrated access (alternating pages 0 and 1)<br>6<br>Distinct pages a c e s ed<br>4<br>2<br>0<br>1 2 3 4 5 9 7 8 6 10<br>Measurement interval<br><!-- End of picture text -->
-
 # Interpretation 
 
 ## Why the same number of writes touches different numbers of pages 
